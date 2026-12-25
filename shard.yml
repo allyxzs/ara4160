@@ -1,0 +1,10 @@
+name: ara4160
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Positive Training Planner — Local planner for positive training with routine, tasks, deadlines and on-device reminders (ARA 4160, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4160:
+    main: src/main.cr
